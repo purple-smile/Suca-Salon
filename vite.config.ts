@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/Suca-Salon/',
     plugins: [
       react(),
       tailwindcss(),
